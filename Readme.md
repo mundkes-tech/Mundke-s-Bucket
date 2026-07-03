@@ -46,11 +46,11 @@ flowchart LR
     end
 
     subgraph Server Side
-        GET_ALL[GET /products]
-        GET_ONE[GET /products/{id}]
-        CREATE[POST /products]
-        UPDATE[PUT /products/{id}]
-        DELETE[DELETE /products/{id}]
+        GET_ALL["GET /products"]
+        GET_ONE["GET /products/{id}"]
+        CREATE["POST /products"]
+        UPDATE["PUT /products/{id}"]
+        DELETE["DELETE /products/{id}"]
     end
 
     subgraph Storage
@@ -85,10 +85,10 @@ flowchart TD
     end
 
     subgraph Frontend_Handlers
-        A1[fetchProducts<br/>GET /products]
-        B1[handleSubmit<br/>POST /products]
-        C1[handleSubmit<br/>PUT /products/{id}]
-        D1[handleDelete<br/>DELETE /products/{id}]
+        A1["fetchProducts<br/>GET /products"]
+        B1["handleSubmit<br/>POST /products"]
+        C1["handleSubmit<br/>PUT /products/{id}"]
+        D1["handleDelete<br/>DELETE /products/{id}"]
         E1[useMemo filter]
         F1[sort toggle]
     end
